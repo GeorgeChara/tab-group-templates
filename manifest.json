@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Tab Group Templates",
+  "version": "1.0.0",
+  "description": "Reset your tab groups back to a saved set of tabs and order.",
+  "permissions": ["tabs", "tabGroups", "storage", "contextMenus"],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "Reset all tab groups to their templates",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png"
+    }
+  },
+  "options_page": "manage.html",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
