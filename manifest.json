@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "Tab Group Templates",
+  "name": "Tab Group Reset",
   "version": "1.0.0",
   "description": "Reset your tab groups back to a saved set of tabs and order.",
   "permissions": ["tabs", "tabGroups", "storage", "contextMenus"],
